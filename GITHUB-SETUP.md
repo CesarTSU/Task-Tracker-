@@ -86,11 +86,12 @@ git push -u origin main
 2. Haz clic en **Settings** (esquina superior derecha)
 3. En el menú izquierdo, selecciona **Pages**
 4. En "Build and deployment":
-   - **Source:** Selecciona `Deploy from a branch`
-   - **Branch:** Selecciona `gh-pages` y `/root`
+   - **Source:** Selecciona `GitHub Actions`
 5. Haz clic en **Save**
 
-**La app estará disponible en:**
+Haz un push a `main`. El workflow validará el proyecto y publicará los archivos estáticos con las acciones oficiales de GitHub Pages.
+
+**La URL de la app aparecerá en Settings → Pages** y tendrá este formato:
 ```
 https://TU_USUARIO.github.io/task-tracker
 ```
@@ -109,9 +110,9 @@ Se ejecuta en cada `push` y `pull_request`:
 - ✓ Jest: Ejecuta las 19 pruebas unitarias
 
 ### Workflow 2: **Deploy**
-Se ejecuta cuando merges a `main`:
-- ✓ Ejecuta tests
-- ✓ Despliega a GitHub Pages
+Se ejecuta en cada `push` a `main`:
+- ✓ Prepara los archivos estáticos de la app
+- ✓ Despliega a GitHub Pages después de ejecutar las pruebas
 
 **Ver workflows:**
 1. Ve a tu repositorio
@@ -149,7 +150,7 @@ git push origin feature/mi-nueva-caracteristica
 □ Repositorio creado en GitHub
 □ Git inicializado localmente
 □ Primer push realizado (`git push -u origin main`)
-□ GitHub Pages configurado (Settings → Pages → gh-pages)
+□ GitHub Pages configurado (Settings → Pages → GitHub Actions)
 □ App disponible en: https://TU_USUARIO.github.io/task-tracker
 □ GitHub Actions ejecutándose (Actions → lint-test.yml ✓)
 □ Todas las pruebas pasando (19/19)
@@ -173,7 +174,7 @@ Luego copia la clave a GitHub (Settings → SSH Keys)
 
 ### Error: "GitHub Pages isn't published"
 1. Ve a Settings → Pages
-2. Verifica que la rama sea `gh-pages`
+2. Verifica que la fuente sea `GitHub Actions`
 3. Puede tomar 1-2 minutos
 
 ### Error: Tests fallando en GitHub Actions

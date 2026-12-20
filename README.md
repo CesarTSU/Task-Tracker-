@@ -121,8 +121,9 @@ npm test
 ### GitHub Pages
 
 1. Ve a **Settings** → **Pages** en tu repositorio
-2. Selecciona `gh-pages` como rama fuente
-3. ¡Tu app estará en: `https://TU_USUARIO.github.io/task-tracker`
+2. En **Build and deployment**, selecciona **GitHub Actions** como fuente
+3. Haz un push a `main` para ejecutar el workflow de despliegue
+4. Cuando termine, abre la URL que aparece en **Settings** → **Pages**
 
 ## 📚 Tecnologías
 
