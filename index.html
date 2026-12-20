@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Tracker - Mi Lista de Tareas</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>📝 Task Tracker</h1>
+        <p class="subtitle">Organiza tus tareas de forma simple</p>
+        
+        <div class="input-group">
+            <input type="text" id="taskInput" placeholder="Agregar nueva tarea...">
+            <button id="addBtn">Agregar</button>
+        </div>
+        
+        <div class="stats">
+            <span id="totalTasks">Total: 0</span>
+            <span id="completedTasks">Completadas: 0</span>
+        </div>
+        
+        <ul id="taskList" class="task-list"></ul>
+        <p id="emptyMsg">No hay tareas. ¡Agrega una!</p>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
